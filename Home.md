@@ -2,7 +2,8 @@
 TextReplaceプラグインは、任意のキーワードを一括で変更できるbaserCMS専用のプラグインです。
 
 * master ・・・最新版
-* dev・・・開発版（baserCMS3系）
+* dev-4・・・開発版（baserCMS4系）
+* dev-3・・・開発版（baserCMS3系）
 
 
 ## なにができるの？
@@ -32,7 +33,7 @@ TextReplaceプラグインは、任意のキーワードを一括で変更でき
 デフォルトでは 固定ページ（Page）、ブログ記事（Blog.BlogPost）が選択可能対象です。
 → /TextReplace/Config/setting.php にて設定
 
-※サイト内検索を利用している場合、検索用データ（Content）を設定に追加して利用してください。  
+※サイト内検索を利用している場合、検索用データ（SearchIndex）を設定に追加して利用してください。  
 
 内容を調整する場合、上記ファイル内の $config['TextReplace']['target'] をもとにして php ファイルを作成し、同一ディレクトリ内に配置してください。  
 ファイル配置後、画面内の「検索置換対象の指定」に追加されます。
